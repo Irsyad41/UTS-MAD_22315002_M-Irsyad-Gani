@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MrPotato"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.063" />
+
+
+    <FrameLayout
+        android:layout_width="120dp"
+        android:layout_height="120dp">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/person"
+            android:contentDescription="foto profile"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:padding="-1dp"
+            android:text="M. Irsyad Gani 2215002"/>
+    </FrameLayout>
+
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="140dp"
+        android:layout_marginStart="-100dp">
+
+        <ImageView
+            android:id="@+id/badan"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_marginRight="100dp"
+            android:src="@drawable/body"/>
+        <ImageView
+            android:id="@+id/tangan"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_marginRight="100dp"
+            android:src="@drawable/arms"/>
+        <ImageView
+            android:id="@+id/telinga"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_marginRight="100dp"
+            android:src="@drawable/ears"/>
+        <ImageView
+            android:id="@+id/mata"
+            android:src="@drawable/eyes"
+            android:layout_marginRight="100dp"
+            android:layout_width="120dp"
+            android:layout_height="120dp"/>
+        <ImageView
+            android:id="@+id/alis"
+            android:src="@drawable/eyebrows"
+            android:layout_marginRight="100dp"
+            android:layout_width="120dp"
+            android:layout_height="120dp"/>
+        <ImageView
+            android:id="@+id/kacamata"
+            android:src="@drawable/glasses"
+            android:layout_marginRight="100dp"
+            android:layout_width="120dp"
+            android:layout_height="120dp"/>
+        <ImageView
+            android:id="@+id/topi"
+            android:src="@drawable/hat"
+            android:layout_marginRight="100dp"
+            android:layout_width="120dp"
+            android:layout_height="120dp"/>
+        <ImageView
+            android:id="@+id/mulut"
+            android:src="@drawable/mouth"
+            android:layout_marginRight="100dp"
+            android:layout_width="120dp"
+            android:layout_height="120dp"/>
+        <ImageView
+            android:id="@+id/kumis"
+            android:src="@drawable/mustache"
+            android:layout_marginRight="100dp"
+            android:layout_width="120dp"
+            android:layout_height="120dp"/>
+        <ImageView
+            android:id="@+id/hidung"
+            android:src="@drawable/nose"
+            android:layout_marginRight="100dp"
+            android:layout_width="120dp"
+            android:layout_height="120dp"/>
+        <ImageView
+            android:id="@+id/sepatu"
+            android:src="@drawable/shoes"
+            android:layout_marginRight="100dp"
+            android:layout_width="120dp"
+            android:layout_height="120dp"/>
+    </FrameLayout>
+
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="200dp"
+        android:layout_marginTop="300dp"
+        android:layout_marginStart="-320dp">
+
+        <CheckBox
+            android:id="@+id/boxtangan"
+            android:text="tangan"
+            android:layout_width="120dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="1dp"
+            android:layout_marginStart="-1dp"/>
+        <CheckBox
+            android:id="@+id/boxtelinga"
+            android:text="telinga"
+            android:layout_width="120dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="30dp"
+            android:layout_marginStart="-1dp"/>
+        <CheckBox
+            android:id="@+id/boxmata"
+            android:text="mata"
+            android:layout_width="120dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="60dp"
+            android:layout_marginStart="-1dp"/>
+        <CheckBox
+            android:id="@+id/boxalis"
+            android:text="alis"
+            android:layout_width="120dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="90dp"
+            android:layout_marginStart="-1dp"/>
+        <CheckBox
+            android:id="@+id/boxkacamata"
+            android:text="kacamata"
+            android:layout_width="120dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="120dp"
+            android:layout_marginStart="-1dp" />
+
+
+        <CheckBox
+            android:id="@+id/boxtopi"
+            android:text="topi"
+            android:layout_width="120dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="1dp"
+            android:layout_marginStart="100dp"/>
+        <CheckBox
+            android:id="@+id/boxmulut"
+            android:text="mulut"
+            android:layout_width="120dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="30dp"
+            android:layout_marginStart="100dp"/>
+        <CheckBox
+            android:id="@+id/boxkumis"
+            android:text="kumis"
+            android:layout_width="120dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="60dp"
+            android:layout_marginStart="100dp"/>
+        <CheckBox
+            android:id="@+id/boxhidung"
+            android:text="hidung"
+            android:layout_width="120dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="90dp"
+            android:layout_marginStart="100dp"/>
+        <CheckBox
+            android:id="@+id/boxsepatu"
+            android:text="sepatu"
+            android:layout_width="120dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="120dp"
+            android:layout_marginStart="100dp"/>
+    </FrameLayout>
+
+
+</LinearLayout>
