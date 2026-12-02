@@ -51,15 +51,16 @@ public class MainActivity extends AppCompatActivity {
         boxsepatu = findViewById(R.id.boxsepatu);
 
         tangan.setVisibility(View.GONE);
-        telinga.setVisibility(View.GONE);
-        mata.setVisibility(View.GONE);
-        alis.setVisibility(View.GONE);
-        kacamata.setVisibility(View.GONE);
-        topi.setVisibility(View.GONE);
-        mulut.setVisibility(View.GONE);
-        kumis.setVisibility(View.GONE);
-        hidung.setVisibility(View.GONE);
-        sepatu.setVisibility(View.GONE);
+        telinga.setVisibility(View.INVISIBLE);
+        mata.setVisibility(View.INVISIBLE);
+        alis.setVisibility(View.INVISIBLE);
+        kacamata.setVisibility(View.INVISIBLE);
+        topi.setVisibility(View.INVISIBLE);
+        mulut.setVisibility(View.INVISIBLE);
+        kumis.setVisibility(View.INVISIBLE);
+        hidung.setVisibility(View.INVISIBLE);
+        sepatu.setVisibility(View.INVISIBLE);
+
 
         boxtangan.setOnClickListener(new View.OnClickListener() {
             @Override
